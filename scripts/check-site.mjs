@@ -28,9 +28,9 @@ for (const chunk of kb.chunks) {
   assert(chunk.text && chunk.anchor, `Incomplete KB chunk: ${chunk.id}`);
 }
 const frensei = kb.chunks.find(c => c.id === 'exp-frensei').text;
-assert(frensei.includes('October 2025 to October 2026'), 'Past role needs confirmed dates');
-assert(!/\b(?:is Founding|to present|Currently: Founding)\b/i.test(frensei), 'Past role must not become a current employer');
-assert(html.includes('October 2025 - October 2026'), 'Visible career dates must match the CV and KB');
+assert(frensei.includes('October 2025 to present'), 'Current role needs its start date and present end');
+assert(!/October 2026/.test(frensei), 'Current role must not carry an end date');
+assert(html.includes('October 2025 - Present'), 'Visible career dates must match the KB');
 assert(html.includes('October 2023 - September 2024'), 'IIT Kanpur dates must match the CV');
 assert(kb.chunks.find(c => c.id === 'education').text.includes('September 2025 to August 2026'), 'Assistant education dates must match the CV');
 assert(html.includes('September 2025 - August 2026'), 'Confirmed MSc dates must be preserved');

@@ -27,8 +27,8 @@ const projects = {
     ]
   },
   compliance: {
-    label: 'CLAWBACKVAULT / PREVIOUS ROLE AT FRENSEI',
-    url: '#resume', link: 'View previous-role experience ↗',
+    label: 'CLAWBACKVAULT / CURRENT ROLE AT FRENSEI',
+    url: '#resume', link: 'View current-role experience ↗',
     stages: [
       ['Inbox', 'Integrate enterprise email', 'At Frensei, November 2025–September 2026, I built Gmail API and Microsoft Graph integrations with OAuth 2.0, incremental synchronization and secure consent flows.', 'Enterprise integration starts with trust and consent.'],
       ['Target', 'Target the relevant signals', 'A targeted email intelligence pipeline replaced full-inbox scanning and reduced LLM inference costs by 80–90% per broker.', 'Use model capacity where it adds decision value.'],
