@@ -668,13 +668,15 @@
 
 @media (min-width: 768px) {
 
-  .paper-adequacy .paper-grid {
+  .paper-adequacy .paper-grid,
+  .paper-sixsigma .paper-grid {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
     align-items: center;
     gap: 28px;
   }
 
-  .paper-adequacy .paper-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .paper-adequacy .paper-stats,
+  .paper-sixsigma .paper-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
   .paper-findings { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 

@@ -44,10 +44,10 @@ way to production. I came into AI through business and operations,
 so before models or tooling my first question is always:
 "what decision are we improving?"
 
-Previously: Founding AI Engineer & Product Lead at Frensei
-Innovation Labs (ClawbackVault AI), Oct 2025-Oct 2026.
+Currently: Founding AI Engineer & Product Lead at Frensei
+Innovation Labs (ClawbackVault AI), Oct 2025-present.
 Independent work: EADIP, Veritas and production AI research. MSc Business Analytics,
-UCD Michael Smurfit (2025-2026). First author of two research
+UCD Michael Smurfit (2025-2026). First author of three research
 preprints on production AI systems (see research/).
 
 Open to: Forward Deployed Engineer · Founding AI Engineer ·
@@ -104,7 +104,7 @@ Tip: 'open links/linkedin.url' opens LinkedIn in a new tab.`),
     experience: D({
       "frensei.md": F(`
 # Founding AI Engineer & Product Lead — Frensei Innovation Labs
-  (ClawbackVault AI) · Dublin · October 2025 - October 2026 (previous role)
+  (ClawbackVault AI) · Dublin · October 2025 - Present (current role)
 
 AI-first compliance intelligence for financial-services
 broker-dealers. Owned full-stack AI architecture, enterprise
@@ -248,6 +248,26 @@ Run 'open research/agent-traces.md' to read the paper.`,
 
 Run 'open research/forward-deployed-engineering.md' to read it.`,
         "https://doi.org/10.5281/zenodo.22813634"),
+
+      "evidence-recovery-six-sigma.md": F(`
+# Evidence Recovery in AI Assisted Six Sigma Through Dependency
+# Tracking and Targeted Revalidation
+  Preprint, Zenodo, 2026 · first author
+  Simulation study, open code · DOI 10.5281/zenodo.23834103
+
+Ties confirmation evidence to the process and observation
+versions a claim names. 2 simulation studies · 8 policies ·
+23,040 evaluation traces.
+
+Supported beneficial acceptances (per 2,880 episodes)
+  full revalidation      92  (0 unsupported)
+  decision-loss planner  34  (0 unsupported, cost 4.40 vs 16.07)
+  no version tracking     0  (92 wrong-version endorsements)
+
+Same deployment outcome, wrong claim: without version tracking
+every endorsement named the original process.
+Run 'open research/evidence-recovery-six-sigma.md' to read it.`,
+        "https://doi.org/10.5281/zenodo.23834103"),
 
       "archive.url": F("https://github.com/advait27/AI-Research", "https://github.com/advait27/AI-Research"),
     }),
